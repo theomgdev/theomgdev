@@ -10,12 +10,20 @@ I work directly with founders and engineering teams. I take over stalled codebas
 
 | [![LLM Edge Bench graph editor](bench.webp)](https://theomgdev.github.io/llm-edge-bench/) | [![The river valley in Sancak](sancak.jpg)](https://theomgdev.github.io/sancak/) | [![Trading activity in DollarBars](bars.webp)](https://theomgdev.github.io/DollarBars/) |
 |:---|:---|:---|
-| **Can a model recover from a wrong answer?** Give it a hint and follow the next branch. | **What can one seed generate?** Explore the roads, rivers and settlements of a medieval world. | **What if a chart measured activity instead of time?** Give every bar the same dollar volume. |
-| [Run LLM Edge Bench](https://theomgdev.github.io/llm-edge-bench/) · [Code](https://github.com/theomgdev/llm-edge-bench) | [Play Sancak](https://theomgdev.github.io/sancak/) · [Code](https://github.com/theomgdev/sancak) | [Try DollarBars](https://theomgdev.github.io/DollarBars/) · [Code](https://github.com/theomgdev/DollarBars) |
+| **Can a model recover from a wrong answer?** Score a pair of replies blind, then reveal the models. | **What can one seed generate?** Sail between medieval harbours and take your save offline. | **What if a chart measured activity instead of time?** Replay a session and test a DollarScript strategy with simulated orders. |
+| [Run LLM Edge Bench](https://theomgdev.github.io/llm-edge-bench/) · [Code](https://github.com/theomgdev/llm-edge-bench) | [Play Sancak](https://theomgdev.github.io/sancak/) · [Code](https://github.com/theomgdev/sancak) | [Try DollarBars](https://theomgdev.github.io/DollarBars/) · [How bars work](https://theomgdev.github.io/projects/dollarbars/) |
+
+## Two codebases I came back to
+
+**[The Key · 2023 → 2026](https://theomgdev.github.io/projects/the-key/)** — My Java planner now handles habits, focus sessions and weekly reviews. The Android download went from 3,251,978 bytes to 284,018 bytes. [See the app](https://theomgdev.github.io/The_Key/).
+
+**[Charlie7 · 2024 → 2026](https://theomgdev.github.io/projects/charlie7/)** — How far can a statistical language model go without a neural network? On Tiny Shakespeare, the reconstructed original rule took 4.74 bits per character. My new frozen model took 2.12. [Train it in your browser](https://theomgdev.github.io/Charlie7/).
 
 ## Behind the builds
 
-- **[OdyssNet](https://github.com/theomgdev/OdyssNet)** — In a compact MNIST experiment, a recurrent model with a 634-parameter core and attention reached 89.89% accuracy. [Inspect the experiments](https://theomgdev.github.io/odyssnet/).
+- **[Basira](https://theomgdev.github.io/basira/)** — Watch the conveyor demo to see how a Python automation tool can use motion to decide where to read the screen first.
+
+- **[OdyssNet](https://github.com/theomgdev/OdyssNet)** — In a compact MNIST experiment, a recurrent model with a 634-parameter core and attention reached 89.89% accuracy. I now work on knowledge tables across GPU, RAM and disk. [Inspect the experiments](https://theomgdev.github.io/odyssnet/).
 - **[Kentin Hikayeleri](https://theomgdev.github.io/projects/kentin-hikayeleri/)** — I led an intern team building an Angular and Leaflet city guide. Try the offline example to see what a visitor can still read after losing connectivity.
 - **[Independent work](https://theomgdev.github.io/projects/freelance/)** — Inspect a Blender wireframe or try a WooCommerce stock display. Both started with a question about the person who would use the result.
 
