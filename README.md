@@ -1,6 +1,6 @@
 [![Cahit Karahan — Full-stack engineering, AI agents and project rescue](cover.png)](https://theomgdev.github.io/)
 
-[**Explore the portfolio**](https://theomgdev.github.io/) · [Türkçe](https://theomgdev.github.io/tr/) · [Research](https://theomgdev.github.io/research/) · [3D studio](https://theomgdev.itch.io/) · [Résumé](https://theomgdev.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/omgdev/) · [Email me](mailto:cksoftwaresystems@gmail.com)
+[**Explore the portfolio**](https://theomgdev.github.io/) · [Türkçe](https://theomgdev.github.io/tr/) · [Research](https://theomgdev.github.io/research/) · [Games & 3D](https://theomgdev.itch.io/) · [Résumé](https://theomgdev.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/omgdev/) · [Email me](mailto:cksoftwaresystems@gmail.com)
 
 I taught myself to code at 12 because I wanted to make a game. Seventeen years later, you can [play one of my worlds](https://theomgdev.github.io/sancak/) in a browser tab.
 
@@ -36,7 +36,7 @@ I gave two 800-neuron networks the same memory task. My rule recalled a cycle of
 | [![LLM Edge Bench graph editor](bench.webp)](https://theomgdev.github.io/llm-edge-bench/) | [![The river valley in Sancak](sancak.jpg)](https://theomgdev.github.io/sancak/) | [![Trading activity in DollarBars](bars.webp)](https://theomgdev.github.io/DollarBars/) |
 |:---|:---|:---|
 | **Can a model recover from a wrong answer?** Score a pair of replies blind, then reveal the models. | **What can one seed generate?** Sail between medieval harbours and take your save offline. | **What if a chart measured activity instead of time?** Replay a session and test a DollarScript strategy with simulated orders. |
-| [Run LLM Edge Bench](https://theomgdev.github.io/llm-edge-bench/) · [Code](https://github.com/theomgdev/llm-edge-bench) | [Play Sancak](https://theomgdev.github.io/sancak/) · [Code](https://github.com/theomgdev/sancak) | [Try DollarBars](https://theomgdev.github.io/DollarBars/) · [How bars work](https://theomgdev.github.io/projects/dollarbars/) |
+| [Run LLM Edge Bench](https://theomgdev.github.io/llm-edge-bench/) · [Code](https://github.com/theomgdev/llm-edge-bench) | [Play Sancak](https://theomgdev.github.io/sancak/) · [itch.io](https://theomgdev.itch.io/sancak) · [Code](https://github.com/theomgdev/sancak) | [Try DollarBars](https://theomgdev.github.io/DollarBars/) · [How bars work](https://theomgdev.github.io/projects/dollarbars/) |
 
 ## Two codebases I came back to
 
