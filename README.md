@@ -12,6 +12,8 @@ I work directly with founders and engineering teams. I take over stalled codebas
 |:---|:---|
 | **Roadside 48** · I built two animated tow trucks and a roadside garage. [Look inside the cab](https://theomgdev.github.io/projects/freelance/#assets) or [watch the trailer](https://www.youtube.com/watch?v=WCe09R_GWCw). | **First Ember** · 204 models, three levels of detail, an offline 3D atlas and a playable quest. [Try six free props in your engine](https://theomgdev.itch.io/camp-at-dusk). |
 
+I built [Azade 48](https://www.cgtrader.com/3d-models/vehicle/truck/animated-vintage-tow-truck-with-custom-fleet-livery-azade-48) with 1,758 editable parts. Want to put your own name on the truck? The second GLB leaves the doors blank. [Browse my Blender models on CGTrader](https://www.cgtrader.com/designers/omgdev).
+
 ## [Draw a digit with OdyssNet](https://theomgdev.github.io/OdyssNet/#playground)
 
 Draw a digit in your browser and step through ten rounds of inference. The demo model scored 98.45% on the 10,000 MNIST test images. [Explore the PyTorch implementation](https://github.com/theomgdev/OdyssNet).
