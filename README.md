@@ -1,10 +1,27 @@
 [![Cahit Karahan — Full-stack engineering, AI agents and project rescue](cover.png)](https://theomgdev.github.io/)
 
-[**Explore the portfolio**](https://theomgdev.github.io/) · [Türkçe](https://theomgdev.github.io/tr/) · [Résumé](https://theomgdev.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/omgdev/) · [Email me](mailto:cksoftwaresystems@gmail.com)
+[**Explore the portfolio**](https://theomgdev.github.io/) · [Türkçe](https://theomgdev.github.io/tr/) · [Research](https://theomgdev.github.io/research/) · [3D studio](https://theomgdev.itch.io/) · [Résumé](https://theomgdev.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/omgdev/) · [Email me](mailto:cksoftwaresystems@gmail.com)
 
 I taught myself to code at 12 because I wanted to make a game. Seventeen years later, you can [play one of my worlds](https://theomgdev.github.io/sancak/) in a browser tab.
 
 I work directly with founders and engineering teams. I take over stalled codebases, build AI agents and get software into production. My first question on a rescue project is **“What was the last version that worked?”**
+
+## Inside the studio
+
+| [![Roadside 48 at dusk](roadside.webp)](https://theomgdev.github.io/projects/freelance/#assets) | [![A lakeside settlement built with First Ember](ember.webp)](https://theomgdev.itch.io/first-ember) |
+|:---|:---|
+| **Roadside 48** · I built two animated tow trucks and a roadside garage. [Look inside the cab](https://theomgdev.github.io/projects/freelance/#assets) or [watch the trailer](https://www.youtube.com/watch?v=WCe09R_GWCw). | **First Ember** · 204 models, three levels of detail, an offline 3D atlas and a playable quest. [Try six free props in your engine](https://theomgdev.itch.io/camp-at-dusk). |
+
+## [Draw a digit with OdyssNet](https://theomgdev.github.io/OdyssNet/#playground)
+
+Draw a digit in your browser and step through ten rounds of inference. The demo model scored 98.45% on the 10,000 MNIST test images. [Explore the PyTorch implementation](https://github.com/theomgdev/OdyssNet).
+
+## [Three papers with code](https://theomgdev.github.io/research/)
+
+I gave two 800-neuron networks the same memory task. My rule recalled a cycle of 9 patterns. Centred Hebb recalled 195. [Change the network size](https://theomgdev.github.io/research/) or [run the UTI experiments](https://github.com/theomgdev/UTI).
+
+- **[EMNS](https://github.com/theomgdev/EMNS)** · I added weights that could never affect the answer. Why did the network protect them from mutation?
+- **[Who Put This Here?](https://theomgdev.github.io/who-put-this-here/)** · When a rule accidentally blocks a legitimate request, does explaining its purpose help the model?
 
 ## [How I work with teams](https://theomgdev.github.io/teams/)
 
@@ -31,7 +48,7 @@ I work directly with founders and engineering teams. I take over stalled codebas
 
 - **[Basira](https://theomgdev.github.io/basira/)** — Watch the conveyor demo to see how a Python automation tool can use motion to decide where to read the screen first.
 
-- **[OdyssNet](https://github.com/theomgdev/OdyssNet)** — In a compact MNIST experiment, a recurrent model with a 634-parameter core and attention reached 89.89% accuracy. I now work on knowledge tables across GPU, RAM and disk. [Inspect the experiments](https://theomgdev.github.io/odyssnet/).
+- **[OdyssNet](https://github.com/theomgdev/OdyssNet)** — Moving part of the knowledge table off the GPU cut peak VRAM from 3.00 to 1.49 GiB in one 2,000-step run on my RTX 3060 Ti. [See the measurements and cache caveat](https://github.com/theomgdev/OdyssNet/blob/main/research/runs/2026-12-19-memory-arms.md).
 - **[Independent work](https://theomgdev.github.io/projects/freelance/)** — Inspect a Blender wireframe or try a WooCommerce stock display. Both started with a question about the person who would use the result.
 
 [Browse the project archive](https://theomgdev.github.io/projects/) · [See experiments in progress](https://theomgdev.github.io/lab/) · [How I evaluate agents](https://theomgdev.github.io/ai-engineering/)
