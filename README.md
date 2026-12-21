@@ -38,15 +38,19 @@ I gave two 800-neuron networks the same memory task. My rule recalled a cycle of
 | [![LLM Edge Bench graph editor](bench.webp)](https://theomgdev.github.io/llm-edge-bench/) | [![The river valley in Sancak](sancak.jpg)](https://theomgdev.github.io/sancak/) | [![Trading activity in DollarBars](bars.webp)](https://theomgdev.github.io/DollarBars/) |
 |:---|:---|:---|
 | **Can a model recover from a wrong answer?** Score a pair of replies blind, then reveal the models. | **What can one seed generate?** Sail between medieval harbours and take your save offline. | **What if a chart measured activity instead of time?** Replay a session and test a DollarScript strategy with simulated orders. |
-| [Run LLM Edge Bench](https://theomgdev.github.io/llm-edge-bench/) · [Code](https://github.com/theomgdev/llm-edge-bench) | [Play Sancak](https://theomgdev.github.io/sancak/) · [itch.io](https://theomgdev.itch.io/sancak) · [Code](https://github.com/theomgdev/sancak) | [Try DollarBars](https://theomgdev.github.io/DollarBars/) · [How bars work](https://theomgdev.github.io/projects/dollarbars/) |
+| [Run LLM Edge Bench](https://theomgdev.github.io/llm-edge-bench/) · [Code](https://github.com/theomgdev/llm-edge-bench) | [Play Sancak](https://theomgdev.github.io/sancak/) · [itch.io](https://theomgdev.itch.io/sancak) · [Code](https://github.com/theomgdev/sancak) | [Try DollarBars](https://theomgdev.github.io/DollarBars/) · [Growth Compass study](https://theomgdev.github.io/projects/dollarbars/#growth-compass) |
 
-## Two codebases I came back to
+## Three codebases I came back to
 
-**[The Key · 2023 → 2026](https://theomgdev.github.io/projects/the-key/)** — My Java planner now handles habits, focus sessions and weekly reviews. The Android download went from 3,251,978 bytes to 284,018 bytes. [See the app](https://theomgdev.github.io/The_Key/).
+**[The Key · 2023 → 2026](https://theomgdev.github.io/projects/the-key/)** — I rebuilt my Java planner with habits, focus sessions and weekly reviews. The original APK was 3,251,978 bytes. [v2.0.12](https://github.com/theomgdev/The_Key/releases/tag/v2.0.12) fits in 295,662 bytes, 91% smaller. [Try the planner](https://theomgdev.github.io/The_Key/).
+
+**[BaşarSoft OL · 2023 → 2026](https://theomgdev.github.io/sample-ol/)** — I built an ASP.NET API for editing routes in 2023. The browser could only create and list them. Now you can drop GeoJSON onto the map, drag a vertex, undo a change and export the route. [See the round-trip tests](https://github.com/theomgdev/sample-ol/blob/master/Tests/geojson.py).
 
 **[Charlie7 · 2024 → 2026](https://theomgdev.github.io/projects/charlie7/)** — How far can a statistical language model go without a neural network? On Tiny Shakespeare, the reconstructed original rule took 4.74 bits per character. My new frozen model took 2.12. [Train it in your browser](https://theomgdev.github.io/Charlie7/).
 
 ## Behind the builds
+
+- **[DollarBars](https://theomgdev.github.io/DollarBars/)** — Press **G** to explore Growth Compass. My [21-market backtest](https://github.com/theomgdev/DollarBars/blob/main/research/allocation/README.md) runs the same allocation code as the app. It also shows where a simple 50% allocation did better.
 
 - **[Basira](https://theomgdev.github.io/basira/)** — Watch the conveyor demo to see how a Python automation tool can use motion to decide where to read the screen first.
 
