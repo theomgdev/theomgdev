@@ -1,6 +1,8 @@
 [![Cahit Karahan — Full-stack engineering, AI agents and project rescue](cover.png)](https://cahitkarahan.com/)
 
-[**Explore the portfolio**](https://cahitkarahan.com/) · [Türkçe](https://cahitkarahan.com/tr/) · [Research](https://cahitkarahan.com/research/) · [Games & 3D](https://theomgdev.itch.io/) · [Résumé](https://cahitkarahan.com/cv/) · [LinkedIn](https://www.linkedin.com/in/omgdev/) · [Email me](mailto:cksoftwaresystems@gmail.com)
+[**Explore the portfolio**](https://cahitkarahan.com/) · [Türkçe](https://cahitkarahan.com/tr/) · [Research](https://cahitkarahan.com/research/) · [Games & 3D](https://theomgdev.itch.io/) · [Résumé](https://cahitkarahan.com/cv/) · [LinkedIn](https://www.linkedin.com/in/omgdev/)
+
+**[cahit@cahitkarahan.com](mailto:cahit@cahitkarahan.com)** · [Gmail](mailto:cksoftwaresystems@gmail.com)
 
 I taught myself to code at 12 because I wanted to make a game. Seventeen years later, you can [play one of my worlds](https://sancak.cahitkarahan.com/) in a browser tab.
 
@@ -61,7 +63,7 @@ I gave two 800-neuron networks the same memory task. My rule recalled a cycle of
 
 ## Have a project stuck before launch?
 
-[Send me the last thing that worked, the current failure and your target date.](mailto:cksoftwaresystems@gmail.com?subject=Project%20rescue) A short description is enough. [See how I approach a rescue](https://cahitkarahan.com/project-rescue/).
+[Send me the last thing that worked, the current failure and your target date.](mailto:cahit@cahitkarahan.com?subject=Project%20rescue) A short description is enough. [See how I approach a rescue](https://cahitkarahan.com/project-rescue/).
 
 [Ekiple nasıl çalışıyorum?](https://cahitkarahan.com/tr/ekiple-calisma/)
 
