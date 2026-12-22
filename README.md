@@ -8,6 +8,12 @@ I taught myself to code at 12 because I wanted to make a game. Seventeen years l
 
 I work directly with founders and engineering teams. I take over stalled codebases, build AI agents and get software into production. My first question on a rescue project is **“What was the last version that worked?”**
 
+## [Which app connected at 14:30?](https://argussecondeye.cahitkarahan.com/#network)
+
+By the time I open Task Manager, the connection may already be gone. In [Argus Second Eye](https://argussecondeye.cahitkarahan.com/), my independent fork of [Argus](https://github.com/Ray-lea/Argus), I added separate controls for sharing live connections and recording TCP history. Both start off. A local AI assistant can query the data you allow through read-only MCP.
+
+[Compare the two queries](https://argussecondeye.cahitkarahan.com/#network) · [Read my review notes](https://github.com/theomgdev/Argus-Second-Eye/blob/main/REVIEW.md) · [Browse the code](https://github.com/theomgdev/Argus-Second-Eye)
+
 ## Inside the studio
 
 | [![Roadside 48 at dusk](roadside.webp)](https://cahitkarahan.com/projects/freelance/#assets) | [![A lakeside settlement built with First Ember](ember.webp)](https://theomgdev.itch.io/first-ember) |
@@ -40,11 +46,11 @@ I gave two 800-neuron networks the same memory task. My rule recalled a cycle of
 | [![LLM Edge Bench graph editor](bench.webp)](https://bench.cahitkarahan.com/) | [![The river valley in Sancak](sancak.jpg)](https://sancak.cahitkarahan.com/) | [![Trading activity in DollarBars](bars.webp)](https://dollarbars.cahitkarahan.com/) |
 |:---|:---|:---|
 | **Can a model recover from a wrong answer?** Score a pair of replies blind, then reveal the models. | **What can one seed generate?** Sail between medieval harbours and take your save offline. | **What if a chart measured activity instead of time?** Replay a session and test a DollarScript strategy with simulated orders. |
-| [Run LLM Edge Bench](https://bench.cahitkarahan.com/) · [Code](https://github.com/theomgdev/llm-edge-bench) | [Play Sancak](https://sancak.cahitkarahan.com/) · [itch.io](https://theomgdev.itch.io/sancak) · [Code](https://github.com/theomgdev/sancak) | [Try DollarBars](https://dollarbars.cahitkarahan.com/) · [Growth Compass study](https://cahitkarahan.com/projects/dollarbars/#growth-compass) |
+| [Run LLM Edge Bench](https://bench.cahitkarahan.com/) · [Code](https://github.com/theomgdev/llm-edge-bench) | [Play Sancak](https://sancak.cahitkarahan.com/) · [itch.io](https://theomgdev.itch.io/sancak) · [Code](https://github.com/theomgdev/sancak) | [Try DollarBars](https://dollarbars.cahitkarahan.com/) · [Growth Compass · 65 markets](https://cahitkarahan.com/projects/dollarbars/#growth-compass) |
 
 ## Three codebases I came back to
 
-**[The Key · 2023 → 2026](https://cahitkarahan.com/projects/the-key/)** — I rebuilt my Java planner with habits, focus sessions and weekly reviews. The original APK was 3,251,978 bytes. [v2.0.12](https://github.com/theomgdev/The_Key/releases/tag/v2.0.12) fits in 295,662 bytes, 91% smaller. [Try the planner](https://thekey.cahitkarahan.com/).
+**[The Key · 2023 → 2026](https://cahitkarahan.com/projects/the-key/)** — I rebuilt my Java planner with habits, focus sessions and an evening recap. The original APK was 3,251,978 bytes. [v2.0.17](https://github.com/theomgdev/The_Key/releases/tag/v2.0.17) fits in 298,133 bytes, 91% smaller. [Try the planner](https://thekey.cahitkarahan.com/).
 
 **[BaşarSoft OL · 2023 → 2026](https://gis.cahitkarahan.com/)** — I built an ASP.NET API for editing routes in 2023. The browser could only create and list them. Now you can drop GeoJSON onto the map, drag a vertex, undo a change and export the route. [See the round-trip tests](https://github.com/theomgdev/sample-ol/blob/master/Tests/geojson.py).
 
