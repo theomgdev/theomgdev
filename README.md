@@ -14,6 +14,14 @@ By the time I open Task Manager, the connection may already be gone. In [Argus S
 
 [Compare the two queries](https://argussecondeye.cahitkarahan.com/#network) · [Read my review notes](https://github.com/theomgdev/Argus-Second-Eye/blob/main/REVIEW.md) · [Browse the code](https://github.com/theomgdev/Argus-Second-Eye)
 
+## [KÖZ · My first morning in an MMORPG I asked AI to build overnight](https://cahitkarahan.com/koz/)
+
+[<img src="https://cahitkarahan.com/assets/img/koz.jpg" width="460" alt="Watch the first KÖZ playtest in Turkish">](https://youtu.be/7dzJgiPcKS0)
+
+I hit record to show a friend what worked. By the end I’d spent 720 gold and all I cared about was my first +1 at the blacksmith. KÖZ is still a prototype. [Skip to the wall bug](https://youtu.be/7dzJgiPcKS0?t=168) or [play Sancak](https://sancak.cahitkarahan.com/) (18+).
+
+[İlk oynanış ve üç kısa kesit](https://cahitkarahan.com/tr/koz/) · [YouTube](https://www.youtube.com/@cahit.karahan) · [TikTok](https://www.tiktok.com/@theomgdev) · [Instagram Reels](https://www.instagram.com/dynamitemuhendis/reels/)
+
 ## Inside the studio
 
 | [![Roadside 48 at dusk](roadside.webp)](https://cahitkarahan.com/projects/freelance/#assets) | [![A lakeside settlement built with First Ember](ember.webp)](https://theomgdev.itch.io/first-ember) |
@@ -25,6 +33,8 @@ I built [Azade 48](https://www.cgtrader.com/3d-models/vehicle/truck/animated-vin
 ## [Draw a digit with OdyssNet](https://odyssnet.cahitkarahan.com/#playground)
 
 Draw a digit in your browser and step through ten rounds of inference. The demo model scored 98.45% on the 10,000 MNIST test images. [Explore the PyTorch implementation](https://github.com/theomgdev/OdyssNet).
+
+**Should a knowledge table start empty?** I held test text out of both training and table construction. After 20.48M tokens, a table learned from scratch came closest to the teacher across five runs (KL 1.078 vs 1.247 without a table). The trade-off was training time, 12.2 vs 5.3 minutes. [Compare the runs](https://odyssnet.cahitkarahan.com/#table) · [Deney notları](https://github.com/theomgdev/OdyssNet/blob/main/research/runs/2026-12-23-scale-20m_TR.md)
 
 ## [Three papers with code](https://cahitkarahan.com/research/)
 
