@@ -14,13 +14,15 @@ By the time I open Task Manager, the connection may already be gone. In [Argus S
 
 [Compare the two queries](https://argussecondeye.cahitkarahan.com/#network) · [Read my review notes](https://github.com/theomgdev/Argus-Second-Eye/blob/main/REVIEW.md) · [Browse the code](https://github.com/theomgdev/Argus-Second-Eye)
 
-## [KÖZ · My first morning in an MMORPG I asked AI to build overnight](https://cahitkarahan.com/koz/)
+## [KÖZ · Play the open beta](https://koz.cahitkarahan.com/?lang=en)
 
-[<img src="https://cahitkarahan.com/assets/img/koz.jpg" width="460" alt="Watch the first KÖZ playtest in Turkish">](https://youtu.be/7dzJgiPcKS0)
+[<img src="https://cahitkarahan.com/assets/img/demos/koz.jpg" width="560" alt="Play KÖZ · Children of the Sky Anvil in your browser">](https://koz.cahitkarahan.com/?lang=en)
 
-I hit record to show a friend what worked. By the end I’d spent 720 gold and all I cared about was my first +1 at the blacksmith. KÖZ is still a prototype. [Skip to the wall bug](https://youtu.be/7dzJgiPcKS0?t=168) or [play Sancak](https://sancak.cahitkarahan.com/) (18+).
+My brother asked why I’d never tried making an MMORPG like the ones we grew up playing. I asked AI to build the first prototype overnight. I went in looking for bugs and came out 720 gold lighter, hoping the blacksmith would give me my first +1.
 
-[İlk oynanış ve üç kısa kesit](https://cahitkarahan.com/tr/koz/) · [YouTube](https://www.youtube.com/@cahit.karahan) · [TikTok](https://www.tiktok.com/@theomgdev) · [Instagram Reels](https://www.instagram.com/dynamitemuhendis/reels/)
+**[Play in English](https://koz.cahitkarahan.com/?lang=en) · [Türkçe oyna](https://koz.cahitkarahan.com/)** · Free in your browser, no sign-up. The pilot server supports up to 50 players at once.
+
+[Watch the first playtest](https://cahitkarahan.com/koz/) · [İlk oynanış ve üç kısa kesit](https://cahitkarahan.com/tr/koz/) · [YouTube](https://www.youtube.com/@cahit.karahan) · [TikTok](https://www.tiktok.com/@theomgdev) · [Instagram Reels](https://www.instagram.com/dynamitemuhendis/reels/)
 
 ## Inside the studio
 
