@@ -28,7 +28,7 @@ My brother asked why I’d never tried making an MMORPG like the ones we grew up
 
 **[Play in English](https://koz.cahitkarahan.com/?lang=en) · [Türkçe oyna](https://koz.cahitkarahan.com/)** · Free in your browser, no sign-up. The first pilot server had room for 50 concurrent players.
 
-[Eight development screenshots](https://cahitkarahan.com/koz/#gallery) · [İlk oynanış](https://cahitkarahan.com/tr/koz/#first-run) · [İkiz düellosu](https://cahitkarahan.com/tr/koz/#twins) · [TikTok](https://www.tiktok.com/@theomgdev) · [Instagram Reels](https://www.instagram.com/dynamitemuhendis/reels/)
+[Play on itch.io](https://theomgdev.itch.io/koz) · [Eight development screenshots](https://cahitkarahan.com/koz/#gallery) · [İlk oynanış](https://cahitkarahan.com/tr/koz/#first-run) · [İkiz düellosu](https://cahitkarahan.com/tr/koz/#twins) · [TikTok](https://www.tiktok.com/@theomgdev) · [Instagram Reels](https://www.instagram.com/dynamitemuhendis/reels/)
 
 ## Inside the studio
 
