@@ -8,6 +8,12 @@ I taught myself to code at 12 because I wanted to make a game. Seventeen years l
 
 I work directly with founders and engineering teams. I take over stalled codebases, build AI agents and get software into production. My first question on a rescue project is **“What was the last version that worked?”**
 
+## [From my desk to YouTube](https://cahitkarahan.com/videos/)
+
+If I were starting over at 12, I’d make a character walk to the spot I clicked. The dragon can wait. Here are [five things I’d tell that kid](https://youtu.be/xfay9nXA6Ac). And here’s what happened when I [challenged my twin in my own game](https://youtu.be/s941Rt5T614?t=906).
+
+[English chapter guide](https://cahitkarahan.com/videos/) · [Türkçe videolar ve bölüm başlıkları](https://cahitkarahan.com/tr/videolar/) · [YouTube](https://www.youtube.com/@cahit.karahan)
+
 ## [Which app connected at 14:30?](https://argussecondeye.cahitkarahan.com/#network)
 
 By the time I open Task Manager, the connection may already be gone. In [Argus Second Eye](https://argussecondeye.cahitkarahan.com/), my independent fork of [Argus](https://github.com/Ray-lea/Argus), I added separate controls for sharing live connections and recording TCP history. Both start off. A local AI assistant can query the data you allow through read-only MCP.
@@ -20,9 +26,9 @@ By the time I open Task Manager, the connection may already be gone. In [Argus S
 
 My brother asked why I’d never tried making an MMORPG like the ones we grew up playing. I asked AI to build the first prototype overnight. I went in looking for bugs and came out 720 gold lighter, hoping the blacksmith would give me my first +1.
 
-**[Play in English](https://koz.cahitkarahan.com/?lang=en) · [Türkçe oyna](https://koz.cahitkarahan.com/)** · Free in your browser, no sign-up. The pilot server supports up to 50 players at once.
+**[Play in English](https://koz.cahitkarahan.com/?lang=en) · [Türkçe oyna](https://koz.cahitkarahan.com/)** · Free in your browser, no sign-up. The first pilot server had room for 50 concurrent players.
 
-[Watch the first playtest](https://cahitkarahan.com/koz/) · [İlk oynanış ve üç kısa kesit](https://cahitkarahan.com/tr/koz/) · [YouTube](https://www.youtube.com/@cahit.karahan) · [TikTok](https://www.tiktok.com/@theomgdev) · [Instagram Reels](https://www.instagram.com/dynamitemuhendis/reels/)
+[Eight development screenshots](https://cahitkarahan.com/koz/#gallery) · [İlk oynanış](https://cahitkarahan.com/tr/koz/#first-run) · [İkiz düellosu](https://cahitkarahan.com/tr/koz/#twins) · [TikTok](https://www.tiktok.com/@theomgdev) · [Instagram Reels](https://www.instagram.com/dynamitemuhendis/reels/)
 
 ## Inside the studio
 
